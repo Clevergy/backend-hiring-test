@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: "backend-hiring-test-kotlin"
+    openWeatherMap:
+      apiBaseUrl: "http://api.openweathermap.org/data/2.5"
+      appId: "a64da59a8c8ccb9be0b66b836c295c72"
